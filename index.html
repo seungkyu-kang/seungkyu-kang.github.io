@@ -1,19 +1,20 @@
-<!DOCTYPE html>
 
+<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>강승규 | Mathematics × Computer Science</title>
 <meta content="수학과 컴퓨터공학을 공부하며 다양한 소프트웨어 프로젝트를 만들어 온 강승규의 포트폴리오." name="description"/>
+
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="style.css" rel="stylesheet">
-</link></head>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+</head>
+
 <body>
 <header class="topbar">
-
 <nav class="nav">
 <a href="#about">About</a>
 <a href="#skills">Skills</a>
@@ -23,45 +24,53 @@
 </nav>
 <button aria-label="메뉴 열기" class="menu">☰</button>
 </header>
+
 <main>
+
+<!-- HOME -->
 <section class="hero section-grid" id="home">
 <div class="hero-copy reveal">
 <p class="eyebrow">MATHEMATICS × COMPUTER SCIENCE</p>
 <h1>강승규<span class="dot">.</span></h1>
 <p class="hero-title">수학적으로 생각하고,<br/><strong>코드로 구현합니다.</strong></p>
 <p class="hero-desc">
-          수학과 컴퓨터공학을 함께 공부하며 게임, 앱, 웹 등 다양한 형태의 프로젝트를 직접 만들고 있습니다.
-          문제를 구조화하고 실제 결과물로 연결하는 과정을 좋아합니다.
-        </p>
+수학과 컴퓨터공학을 함께 공부하며 게임, 앱, 웹 등 다양한 형태의 프로젝트를 직접 만들고 있습니다.
+문제를 구조화하고 실제 결과물로 연결하는 과정을 좋아합니다.
+</p>
 <div class="hero-actions">
 <a class="btn primary" href="#projects">프로젝트 보기</a>
 <a class="btn ghost" href="#about">About Me</a>
 </div>
 </div>
+
 <div class="hero-art reveal">
 <div class="grid-plane"></div>
 <div class="orb"></div>
 <div class="code-card">
 <span>const</span> idea = <span>"problem"</span>;<br/>
 <span>while</span> (idea) {<br/>
-            analyze();<br/>
-            build();<br/>
-          }
-        </div>
+&nbsp;&nbsp;analyze();<br/>
+&nbsp;&nbsp;build();<br/>
+}
+</div>
 <div class="math-card">f(x) → solution</div>
 </div>
 </section>
+
+<!-- ABOUT -->
 <section class="section about" id="about">
 <div class="section-head reveal">
 <p class="eyebrow">01 · ABOUT</p>
 <h2>저는 이런 방식으로<br/><span>배우고 만들어요.</span></h2>
 </div>
+
 <div class="about-layout">
 <div class="about-text reveal">
 <p class="lead">수학과 컴퓨터공학을 함께 전공하며, 배운 개념을 직접 프로그램으로 만들어 보는 것을 중요하게 생각합니다.</p>
 <p>처음부터 완벽한 결과물을 만드는 것보다 하나의 문제를 정하고, 필요한 기술을 찾아 배우고, 직접 구현하면서 개선해 나가는 방식으로 프로젝트를 진행해 왔습니다.</p>
 <p>게임 개발에서 웹 개발, AI를 활용한 애플리케이션까지 관심 분야를 넓혀 가며 다양한 프로젝트 경험을 쌓았습니다.</p>
 </div>
+
 <div class="profile-card reveal">
 <div class="profile-top"><span class="profile-index">PROFILE</span><span class="profile-no">01</span></div>
 <div class="profile-name">강승규</div>
@@ -73,11 +82,14 @@
 </div>
 </div>
 </section>
+
+<!-- SKILLS -->
 <section class="section skills" id="skills">
 <div class="section-head reveal">
 <p class="eyebrow">02 · SKILLS</p>
 <h2>기술을 배우는 목적은<br/><span>무언가를 만드는 것.</span></h2>
 </div>
+
 <div class="skill-grid">
 <article class="skill-card reveal">
 <span class="skill-num">01</span>
@@ -85,141 +97,221 @@
 <p>C · Java · Python · JavaScript</p>
 <small>프로그래밍 언어</small>
 </article>
+
 <article class="skill-card reveal">
 <span class="skill-num">02</span>
 <h3>Frontend</h3>
 <p>HTML · CSS · JavaScript</p>
 <small>웹 페이지 UI 및 사용자 인터페이스 구현</small>
 </article>
+
 <article class="skill-card reveal">
 <span class="skill-num">03</span>
 <h3>Backend</h3>
 <p>Java · Spring Boot · MySQL · JPA</p>
 <small>서버 API 개발</small>
 </article>
+
 <article class="skill-card reveal">
 <span class="skill-num">04</span>
 <h3>CS</h3>
-<p>자료구조 · 알고리즘 </p>
+<p>자료구조 · 알고리즘</p>
 <small>컴퓨터공학 기초 지식 및 문제 해결</small>
 </article>
 </div>
 </section>
+
+<!-- PROJECTS -->
 <section class="section projects" id="projects">
 <div class="section-head reveal">
 <p class="eyebrow">03 · PROJECTS</p>
 <h2>직접 만들었던<br/><span>프로젝트들.</span></h2>
 </div>
+
+<!-- PROJECT 01 : 부산행 -->
 <div class="featured-project reveal" data-project="busan">
 <div class="featured-media">
-<img alt="부산행 게임 프로젝트 이미지" onerror="this.style.display='none'" src="img/portfolio/부산행.png"/>
-
+<img
+alt="부산행 게임 프로젝트 이미지"
+onerror="this.style.display='none'"
+src="img/portfolio/부산행.png"
+/>
 </div>
+
 <div class="featured-info">
-
+<p>PROJECT 01</p>
 <h3>부산행 게임</h3>
-<p>부산행 영화를 모티브로 C언어로 제작한 게임 프로젝트입니다. 확률을 활용해 시민과 캐릭터를 움직이며 좀비로부터 시민을 탈출시키는 게임 구조를 구현했습니다.</p>
+<p>
+부산행 영화를 모티브로 C언어로 제작한 게임 프로젝트입니다.
+확률을 활용해 시민과 캐릭터를 움직이며
+좀비로부터 시민을 탈출시키는 게임 구조를 구현했습니다.
+</p>
+</div>
+</div>
 
-</div>
-</div>
 <div class="project-list">
+
+<!-- PROJECT 02 : 쭈꾸미 -->
 <article class="project-card reveal" data-project="squid">
-<div class="project-img"><img alt="쭈꾸미 게임 프로젝트 이미지" src="https://seungkyu-kang.github.io/img/portfolio/오징어게임.png"/></div>
-<div class="project-info"><p>PROJECT 02</p><h3>쭈꾸미 게임</h3><p>C언어로 제작한 오징어 게임 콘셉트의 팀 프로젝트입니다. 여러 미니게임과 생존 판정을 하나의 게임 흐름으로 구성했으며, 팀원들과 기능을 함께 구현했습니다.</p></div>
+<div class="project-img">
+<img
+alt="쭈꾸미 게임 프로젝트 이미지"
+src="https://seungkyu-kang.github.io/img/portfolio/오징어게임.png"
+/>
+</div>
+<div class="project-info">
+<p>PROJECT 02</p>
+<h3>쭈꾸미 게임</h3>
+<p>
+C언어로 제작한 오징어 게임 콘셉트의 팀 프로젝트입니다.
+여러 미니게임과 생존 판정을 하나의 게임 흐름으로 구성했으며,
+팀원들과 기능을 함께 구현했습니다.
+</p>
+</div>
 </article>
+
+<!-- PROJECT 03 : MALL LAB -->
 <article class="project-card reveal" data-project="shop">
-<div class="project-img"><img alt="온라인 쇼핑몰 프로젝트 이미지" src="https://seungkyu-kang.github.io/img/portfolio/이미지%20쇼핑몰.png"/></div>
-<div class="project-info"><p>PROJECT 03</p><h3>온라인 쇼핑몰</h3><p>웹 개발을 통해 온라인 쇼핑몰 형태의 페이지를 만들어 보며 상품 중심의 화면과 서비스 구조를 경험했습니다.</p></div>
+<div class="project-img">
+<img
+alt="온라인 쇼핑몰 프로젝트 이미지"
+src="https://seungkyu-kang.github.io/img/portfolio/이미지%20쇼핑몰.png"
+/>
+</div>
+<div class="project-info">
+<p>PROJECT 03</p>
+<h3>온라인 쇼핑몰</h3>
+<p>
+웹 개발을 통해 온라인 쇼핑몰 형태의 페이지를 만들어 보며
+상품 중심의 화면과 서비스 구조를 경험했습니다.
+</p>
+</div>
 </article>
+
+<!-- PROJECT 04 : 개인 포트폴리오 -->
 <article class="project-card reveal" data-project="original-portfolio">
-<div class="project-img"><img alt="JavaScript 과제로 제작한 개인 포트폴리오 웹사이트" src="original-portfolio/img/profile.png"/></div>
-<div class="project-info"><p>PROJECT 04</p><h3>개인 포트폴리오 웹사이트</h3><p>JavaScript 과제로 제작한 개인 포트폴리오입니다. 제공된 웹 템플릿을 바탕으로 자기소개, 보유 기술, 프로젝트, 희망 직무를 정리해 하나의 웹사이트로 구성했습니다.</p></div>
+<div class="project-img">
+<img
+alt="JavaScript 과제로 제작한 개인 포트폴리오 웹사이트"
+src="original-portfolio/img/profile.png"
+/>
+</div>
+<div class="project-info">
+<p>PROJECT 04</p>
+<h3>개인 포트폴리오 웹사이트</h3>
+<p>
+JavaScript 과제로 제작한 개인 포트폴리오입니다.
+제공된 웹 템플릿을 바탕으로 자기소개, 보유 기술,
+프로젝트, 희망 직무를 정리해 하나의 웹사이트로 구성했습니다.
+</p>
+</div>
 </article>
+
 </div>
 </section>
+
+<!-- CERTIFICATES -->
 <section class="section certificates" id="certificates">
 <div class="section-head reveal">
 <p class="eyebrow">04 · CERTIFICATES</p>
 <h2>자격증<br/><span></span></h2>
 </div>
+
 <div class="certificate-card reveal">
 <div class="certificate-mark">01</div>
 <div class="certificate-main">
-
 <h3>정보처리기사</h3>
-<p>한국산업인력공단에서 취득한 국가기술자격입니다. 소프트웨어 설계·개발, 데이터베이스, 네트워크 등 컴퓨터공학 전반의 기초 지식을 학습하고 실기합격했습니다.</p>
-
+<p>
+한국산업인력공단에서 취득한 국가기술자격입니다.
+소프트웨어 설계·개발, 데이터베이스, 네트워크 등
+컴퓨터공학 전반의 기초 지식을 학습하고 실기합격했습니다.
+</p>
+<span class="certificate-date">취득일 : 2026.06.12</span>
 </div>
 </div>
 </section>
+
+<!-- CONTACT -->
 <section class="section contact" id="contact">
 <div class="contact-box reveal">
 <p class="eyebrow">06 · CONTACT</p>
 <h2>더 궁금하다면<br/><span>편하게 연락주세요.</span></h2>
 <p class="contact-copy">프로젝트와 개발 경험에 대해 이야기하고 싶습니다.</p>
+
 <div class="contact-links">
 <a href="https://github.com/seungkyu-kang" rel="noreferrer" target="_blank">
-    GitHub ↗
-  </a>
+GitHub ↗
+</a>
 <span>sengkue@naver.com</span>
 </div>
 </div>
 </section>
+
 </main>
 
 <script src="script.js"></script>
+
 <script>
-  document.querySelector('[data-project="busan"]')?.addEventListener('click', () => {
-    window.location.href = 'busanhaeng.html';
-  });
-  document.querySelector('[data-project="busan"]')?.setAttribute('role', 'link');
-  document.querySelector('[data-project="busan"]')?.setAttribute('tabindex', '0');
-  document.querySelector('[data-project="busan"]')?.addEventListener('keydown', (event) => {
-    if (event.key === 'Enter' || event.key === ' ') {
-      event.preventDefault();
-      window.location.href = 'busanhaeng.html';
-    }
-  });
+// 부산행 프로젝트
+document.querySelector('[data-project="busan"]')?.addEventListener('click', () => {
+window.location.href = 'busanhaeng.html';
+});
 
-  document.querySelector('[data-project="shop"]')?.addEventListener('click', () => {
-    window.location.href = 'malllab.html';
-  });
+document.querySelector('[data-project="busan"]')?.setAttribute('role', 'link');
+document.querySelector('[data-project="busan"]')?.setAttribute('tabindex', '0');
 
-  document.querySelector('[data-project="original-portfolio"]')?.addEventListener('click', () => {
-    window.location.href = 'original-portfolio-detail.html';
-  });
-  document.querySelector('[data-project="original-portfolio"]')?.setAttribute('role', 'link');
-  document.querySelector('[data-project="original-portfolio"]')?.setAttribute('tabindex', '0');
-  document.querySelector('[data-project="original-portfolio"]')?.addEventListener('keydown', (event) => {
-    if (event.key === 'Enter' || event.key === ' ') {
-      event.preventDefault();
-      window.location.href = 'original-portfolio-detail.html';
-    }
-  });
+document.querySelector('[data-project="busan"]')?.addEventListener('keydown', (event) => {
+if (event.key === 'Enter' || event.key === ' ') {
+event.preventDefault();
+window.location.href = 'busanhaeng.html';
+}
+});
 
-  document.querySelector('[data-project="squid"]')?.addEventListener('click', () => {
-    window.location.href = 'jjuggumi.html';
-  });
+// 온라인 쇼핑몰
+document.querySelector('[data-project="shop"]')?.addEventListener('click', () => {
+window.location.href = 'malllab.html';
+});
 
-  document.querySelector('[data-project="squid"]')?.setAttribute('role', 'link');
-  document.querySelector('[data-project="squid"]')?.setAttribute('tabindex', '0');
+document.querySelector('[data-project="shop"]')?.setAttribute('role', 'link');
+document.querySelector('[data-project="shop"]')?.setAttribute('tabindex', '0');
 
-  document.querySelector('[data-project="squid"]')?.addEventListener('keydown', (event) => {
-    if (event.key === 'Enter' || event.key === ' ') {
-      event.preventDefault();
-      window.location.href = 'jjuggumi.html';
-    }
-  });
+document.querySelector('[data-project="shop"]')?.addEventListener('keydown', (event) => {
+if (event.key === 'Enter' || event.key === ' ') {
+event.preventDefault();
+window.location.href = 'malllab.html';
+}
+});
 
-  document.querySelector('[data-project="shop"]')?.setAttribute('role', 'link');
-  document.querySelector('[data-project="shop"]')?.setAttribute('tabindex', '0');
+// 개인 포트폴리오
+document.querySelector('[data-project="original-portfolio"]')?.addEventListener('click', () => {
+window.location.href = 'original-portfolio-detail.html';
+});
 
-  document.querySelector('[data-project="shop"]')?.addEventListener('keydown', (event) => {
-    if (event.key === 'Enter' || event.key === ' ') {
-      event.preventDefault();
-      window.location.href = 'malllab.html';
-    }
-  });
+document.querySelector('[data-project="original-portfolio"]')?.setAttribute('role', 'link');
+document.querySelector('[data-project="original-portfolio"]')?.setAttribute('tabindex', '0');
+
+document.querySelector('[data-project="original-portfolio"]')?.addEventListener('keydown', (event) => {
+if (event.key === 'Enter' || event.key === ' ') {
+event.preventDefault();
+window.location.href = 'original-portfolio-detail.html';
+}
+});
+
+// 쭈꾸미 게임
+document.querySelector('[data-project="squid"]')?.addEventListener('click', () => {
+window.location.href = 'jjuggumi.html';
+});
+
+document.querySelector('[data-project="squid"]')?.setAttribute('role', 'link');
+document.querySelector('[data-project="squid"]')?.setAttribute('tabindex', '0');
+
+document.querySelector('[data-project="squid"]')?.addEventListener('keydown', (event) => {
+if (event.key === 'Enter' || event.key === ' ') {
+event.preventDefault();
+window.location.href = 'jjuggumi.html';
+}
+});
 </script>
+
 </body>
 </html>
