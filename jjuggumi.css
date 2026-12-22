@@ -25,3 +25,13 @@
 .share-legend b{font:11px var(--mono);color:#dce7d7;margin-top:4px}
 .share-legend .share-self span,.share-legend .share-self b{color:var(--lime)}
 @media(max-width:520px){.contribution-share{padding:15px 12px}.share-legend{grid-template-columns:1fr 1fr;row-gap:13px}.share-legend>div:last-child{grid-column:1/-1}.share-heading span{font-size:9px}.contribution-lead p strong{font-size:36px}}
+
+/* 정리된 프로젝트 소개 화면 */
+.hero-grid{grid-template-columns:minmax(0,1fr);gap:0;max-width:900px}
+.hero-copy{max-width:900px}
+.hero h1{max-width:900px;font-size:clamp(42px,7.5vw,92px);line-height:1.2;letter-spacing:-.065em}
+.hero-actions{margin-top:30px}
+.topbar{justify-content:flex-end}
+.back-link{font-family:inherit;font-size:13px;letter-spacing:0}
+.footer{justify-content:flex-end}
+@media(max-width:700px){.hero h1{font-size:clamp(36px,10vw,58px)}}
