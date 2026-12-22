@@ -1,0 +1,18 @@
+@import url('jjuggumi.css');
+.gameplay-section{padding-top:110px}
+.gameplay-shot{margin:28px 0 0;background:#080a08;border:1px solid #303b30;padding:12px;box-shadow:0 24px 70px #0008}
+.gameplay-shot img{display:block;width:100%;height:auto;max-height:650px;object-fit:contain;background:#0b0b0b}
+.gameplay-shot figcaption{display:flex;justify-content:space-between;gap:15px;padding:13px 5px 2px;color:#879482;font:9px var(--mono);letter-spacing:.1em}
+.legend-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
+.legend-grid>div{display:flex;align-items:center;gap:12px;padding:13px 16px;border:1px solid #303c30;background:#101610}
+.legend-grid b{font:17px var(--mono);color:var(--lime)}
+.legend-grid span{font-size:11px;color:#aab5a6}
+.mechanics-section{padding-top:110px}
+.mechanic-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:32px}
+.mechanic-grid article{position:relative;min-height:190px;padding:25px 27px;border:1px solid #303c30;background:#101610}
+.mechanic-no{font:10px var(--mono);letter-spacing:.12em;color:var(--lime)}
+.mechanic-grid h3{font-size:18px;margin:17px 0 9px}
+.mechanic-grid p{font-size:12px;line-height:1.9;color:#9aa597;margin:0}
+.busan-terminal .terminal-message{color:var(--lime)}
+@media(max-width:800px){.gameplay-section,.mechanics-section{padding-top:80px}.mechanic-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.gameplay-section,.mechanics-section{padding-top:65px}.gameplay-shot{padding:6px}.gameplay-shot figcaption{font-size:8px}.legend-grid{grid-template-columns:repeat(2,1fr)}.mechanic-grid{grid-template-columns:1fr}.mechanic-grid article{min-height:0;padding:21px}.mechanic-grid h3{margin-top:12px}}
